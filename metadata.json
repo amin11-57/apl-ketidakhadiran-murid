@@ -1,0 +1,7 @@
+{
+  "name": "Aplikasi Ketidakhadiran SDN Bangsal",
+  "description": "Aplikasi pencatatan ketidakhadiran siswa SDN Bangsal dengan fitur upload bukti foto dan rekap otomatis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
